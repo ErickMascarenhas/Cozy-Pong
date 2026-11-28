@@ -1,0 +1,27 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 83c63e41b5e443c3bbc89116ff23dc77, type: 3}
+  m_Name: CozyPongSettings
+  m_EditorClassIdentifier: Assembly-CSharp::CozyPongSettings
+  recordSessions: 1
+  exposureLimitMinutes: 0
+  skyboxBrightness: 1
+  useProjectIcons: 0
+  projectIcons:
+  - {fileID: 21300000, guid: d0eda0039d8d89349a8b87c084ec4a40, type: 3}
+  - {fileID: 21300000, guid: 94477cf21ba70dc4ca03392185189c87, type: 3}
+  - {fileID: 21300000, guid: 65d4469be2d00d8489c453a00f8529f3, type: 3}
+  - {fileID: 21300000, guid: de54564373e8a8747a51dedc617a4801, type: 3}
+  - {fileID: 21300000, guid: c3aed25ee17feaf4e926fbfac4f9f61e, type: 3}
+  - {fileID: 21300000, guid: 58a799155fbe05143b24da64106afc11, type: 3}
+  - {fileID: 21300000, guid: 1e5a3bb0047c2b745b7592f67e8617ec, type: 3}
+  - {fileID: 21300000, guid: 9ba8fc48d57f0b742bf3c4449548698e, type: 3}
